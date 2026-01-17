@@ -36,14 +36,6 @@ O projeto foi construído com uma stack moderna e eficiente:
 
 ---
 
-## 📸 Screenshots
-
-| Home Page | Carrinho de Compras |
-|:---:|:---:|
-| *(Coloque o link da imagem da Home aqui)* | *(Coloque o link da imagem do Carrinho aqui)* |
-
----
-
 ## 🚀 Como Executar
 
 Siga os passos abaixo para rodar a loja virtual no seu ambiente local:
