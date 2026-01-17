@@ -29,9 +29,9 @@ Este projeto simula uma loja virtual moderna. O objetivo principal foi criar uma
 
 O projeto foi construído com uma stack moderna e eficiente:
 
-* **Frontend:** HTML5, CSS3, JavaScript (ou React/Vue - *edite aqui*)
-* **Backend:** (Ex: Python com Flask/Django, Node.js, PHP - *edite aqui*)
-* **Banco de Dados:** (Ex: MySQL, PostgreSQL, SQLite - *edite aqui*)
+* **Frontend:** HTML5, CSS3, JavaScript
+* **Backend:** PHP
+* **Banco de Dados:** PostgreSQL
 * **Versionamento:** Git & GitHub
 
 ---
